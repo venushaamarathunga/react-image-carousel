@@ -1,0 +1,25 @@
+body {
+  background-color: black;
+  color: whitesmoke;
+  justify-content: center;
+}
+
+.imageCarousel {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.img {
+  height: 50vw;
+  width: 50vw;
+}
+
+.show {
+  display: block;
+}
+
+.hide {
+  display: none;
+}
